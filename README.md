@@ -1,6 +1,6 @@
 # proxmox-cloudinit-templates
 
-Build **Proxmox VE** VM templates from official Debian and Ubuntu cloud images in one command. Every clone boots in seconds with its user, SSH key and IP set by cloud-init, which is how I provision customer VPS at scale.
+Builds Proxmox VE VM templates from the official Debian and Ubuntu cloud images. A clone boots in seconds with its user, SSH key and IP set by cloud-init. This is how we provision customer VPS at MAHosting.
 
 ## Supported images
 
@@ -13,11 +13,11 @@ Build **Proxmox VE** VM templates from official Debian and Ubuntu cloud images i
 
 ## What the template gets
 
-- Image **checksum verified** against the vendor's SHA sums before import
-- VirtIO SCSI single with **iothread, discard and SSD** emulation for fast thin disks
-- `cpu host`, serial console, **QEMU guest agent** with fstrim on clone
-- Cloud-init drive with DHCP default and package upgrade on first boot
-- Disk resized to your chosen size, then converted to a template
+- The image checksum is verified against the vendor's SHA sums before import
+- VirtIO SCSI single with iothread, discard and SSD emulation, for fast thin disks
+- `cpu host`, a serial console, and the QEMU guest agent with fstrim on clone
+- A cloud-init drive with DHCP by default and package upgrade on first boot
+- The disk is resized to your size, then the VM becomes a template
 
 ## Usage
 
